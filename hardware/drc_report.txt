@@ -1,0 +1,16 @@
+** Drc report for buck48_crowbar.kicad_pcb **
+** Created on 2026-12-22T13:50:51+1100 **
+
+** Found 2 DRC violations **
+[lib_footprint_mismatch]: Footprint 'ToolingHole_1.152mm_NPTH' does not match copy in library 'buck48'.
+    Local override; warning
+    @(103.5000 mm, 95.0000 mm): Footprint TH1
+[lib_footprint_mismatch]: Footprint 'ToolingHole_1.152mm_NPTH' does not match copy in library 'buck48'.
+    Local override; warning
+    @(171.0000 mm, 155.0000 mm): Footprint TH2
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **

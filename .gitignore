@@ -1,0 +1,10 @@
+*-backups/
+*.lck
+*.kicad_prl
+_autosave-*
+fp-info-cache
+*.bak
+__pycache__/
+route.dsn
+route.ses
+fr.log
