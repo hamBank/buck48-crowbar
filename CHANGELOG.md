@@ -1,5 +1,11 @@
 # Changelog
 
+## Rev K — 2026-12-26
+- Added a fuse-blown indicator: yellow LED D6 (KT-0603Y, C2287) fed from VIN_RAW through R31 (33k 1206), shorted by Q4 (MMBT3904) while VIN is present; Q4 base driven from VIN by R32/R33 (100k/47k).
+- D6 lights only when input is present and F1 is open; no current is fed into the regulator side. Standby cost ≈ 65mW.
+- Parts placed below the fuse holder; fuse label moved under them; "FUSE BLOWN" legend beside D6.
+- Incremental route (existing tracks protected), DRC and schematic parity clean.
+
 ## Rev J — 2026-12-22
 - Board shrunk from 99.5 × 60 mm to 74.5 × 50 mm (−38% area); panel 74.5 × 70 mm with 10mm rails.
 - Main power path along the top edge: J1 → F1 → C1 → U1 → L1 → Cout → J2.

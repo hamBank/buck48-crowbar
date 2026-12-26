@@ -21,7 +21,7 @@ for r in rows[1:]:
 csv.writer(open(f'{OUT}/bom_assembly_rev{REV}.csv','w',newline='')).writerows(out)
 import pcbnew
 b=pcbnew.LoadBoard(pcb)
-ROT={'U1':-90,'U3':-90,'U2':180,'Q2':180,'J3':90,'J4':90,'J1':0,'J2':0}
+ROT={'U1':-90,'U3':-90,'U2':180,'Q2':180,'Q4':180,'J3':90,'J4':90,'J1':0,'J2':0}
 CENT={'J1','J2','J3','J4','Q1'}
 bomrefs=set(x for r in out[1:] for x in r[1].split(','))
 cpl=[]

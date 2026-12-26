@@ -14,3 +14,4 @@ These scripts were used to produce rev H and rev J from the KiCad project. They 
 | `fill.py` | Fills all zones in a fresh process |
 | `fab.py` | Exports gerbers/drill, merges V-cuts into the outline (`mergevcut.py`), and writes the BOM and CPL with JLC rotation fixes |
 | `revH_add_31v_row_*.py` | Rev G → rev H edits: 2 × 7 headers, R29/R30, new values |
+| `revK_fuse_led_*.py` | Rev J → rev K: fuse-blown indicator symbols and footprints (then DSN export with existing wiring set to `protect`, Freerouting, SES import, fill) |
